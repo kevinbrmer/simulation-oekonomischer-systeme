@@ -1,0 +1,10 @@
+# Allowlist for reviewed private backup. New files require deliberate review.
+*
+!*/
+!/.gitignore
+!/GITHUB-BACKUP.md
+!/tools/__init__.py
+!/tools/notion_sos.py
+!/tools/tableau_tutorial.py
+!/tools/tableau_tutorial_workbook.py
+!/tools/twb_struktur_check.py
